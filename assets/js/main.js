@@ -4,7 +4,7 @@
 // and tapping it shows a message instead of going nowhere.
 const STORE_LINKS = {
   ios: "https://apps.apple.com/app/id6809999070",
-  android: "", // paste the Google Play listing URL here once it's approved
+  android: "https://play.google.com/store/apps/details?id=com.chookychasinglife.notanothermonday",
 };
 
 (() => {

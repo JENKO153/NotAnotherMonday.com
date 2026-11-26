@@ -32,7 +32,7 @@
   <link rel="preload" as="image" href="assets/screens/app/home.webp" fetchpriority="high">
   <link rel="stylesheet" href="assets/css/style.css?v=2026111403">
   <script>document.documentElement.classList.add("js");setTimeout(function(){if(!window.__namReady){document.documentElement.classList.remove("js");}},2500);</script>
-  <script src="assets/js/main.js?v=2026111101" defer></script>
+  <script src="assets/js/main.js?v=2026112601" defer></script>
   <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -237,20 +237,15 @@
       <h1 class="display" id="hero-title" data-split data-delay="150">Small steps. A brighter you.</h1>
       <p class="lead" data-reveal style="--d:500ms">Build positive habits, plan workouts, save recipes and celebrate personal bests.<span class="lead-more"> Not Another Monday turns “I’ll start next week” into one small win today.</span></p>
       <div class="stores" data-reveal style="--d:650ms" id="download">
-        <a class="store store-waitlist" href="#android-waitlist" data-waitlist-link>
-          <svg><use href="#i-play"/></svg>
-          <span><small>On Android?</small><strong>Join the waitlist</strong></span>
-        </a>
         <a class="store" href="https://apps.apple.com/app/id6809999070" target="_blank" rel="noopener" data-store="ios" aria-label="Download on the App Store">
           <svg><use href="#i-apple"/></svg>
           <span><small>Download on the</small><strong>App Store</strong></span>
         </a>
-        <a class="store is-soon" href="#android-waitlist" data-store="android" aria-label="Coming soon to Google Play: join the Android waitlist">
+        <a class="store" href="https://play.google.com/store/apps/details?id=com.chookychasinglife.notanothermonday" target="_blank" rel="noopener" data-store="android" aria-label="Get it on Google Play">
           <svg><use href="#i-play"/></svg>
-          <span><small>Coming soon to</small><strong>Google Play</strong></span>
+          <span><small>Get it on</small><strong>Google Play</strong></span>
         </a>
       </div>
-      <a class="waitlist-link" href="#android-waitlist" data-waitlist-link data-reveal style="--d:720ms"><svg aria-hidden="true"><use href="#i-play"/></svg>On Android? Join the waitlist <svg aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
       <div class="hero-meta" data-reveal style="--d:800ms">
         <span class="chip soft"><svg><use href="#i-check"/></svg> Free to start</span>
         <span class="chip soft"><svg><use href="#i-sparkles"/></svg> 7-day Premium trial</span>
@@ -817,38 +812,13 @@
         <svg><use href="#i-apple"/></svg>
         <span><small>Download on the</small><strong>App Store</strong></span>
       </a>
-      <a class="store light is-soon" href="#android-waitlist" data-store="android" aria-label="Coming soon to Google Play: join the Android waitlist">
+      <a class="store light" href="https://play.google.com/store/apps/details?id=com.chookychasinglife.notanothermonday" target="_blank" rel="noopener" data-store="android" aria-label="Get it on Google Play">
         <svg><use href="#i-play"/></svg>
-        <span><small>Coming soon to</small><strong>Google Play</strong></span>
+        <span><small>Get it on</small><strong>Google Play</strong></span>
       </a>
     </div>
     <span class="tagline" data-reveal style="--d:250ms">A happier, brighter Monday starts here.</span>
 
-    <!-- Android waitlist → MailerLite form "NAM – Android waitlist (website)"
-         (account 2125905, form 202269857095354365, group "NAM Android launch list", double opt-in) -->
-    <div class="waitlist" id="android-waitlist" data-waitlist data-reveal>
-      <div class="waitlist-head">
-        <span class="waitlist-icon"><svg aria-hidden="true"><use href="#i-play"/></svg></span>
-        <div>
-          <h3 id="wl-title">Coming to Android</h3>
-          <p>Already on the App Store. Join the waitlist and we’ll email you the moment it lands on Google Play.</p>
-        </div>
-      </div>
-      <form class="waitlist-form" novalidate aria-labelledby="wl-title"
-            action="https://assets.mailerlite.com/jsonp/2125905/forms/202269857095354365/subscribe" method="post">
-        <label class="sr-only" for="wl-name">First name (optional)</label>
-        <input class="wl-input" id="wl-name" type="text" name="fields[name]" placeholder="First name" autocomplete="given-name">
-        <label class="sr-only" for="wl-email">Email address</label>
-        <input class="wl-input" id="wl-email" type="email" name="fields[email]" placeholder="Your email" autocomplete="email" required>
-        <!-- honeypot: bots fill this, people never see it -->
-        <div class="wl-hp" aria-hidden="true"><input type="text" name="nam_wl_website" tabindex="-1" autocomplete="off" aria-hidden="true"></div>
-        <input type="hidden" name="ml-submit" value="1">
-        <input type="hidden" name="anticsrf" value="true">
-        <button class="btn wl-btn" type="submit">Join the waitlist</button>
-      </form>
-      <p class="wl-msg" role="status" aria-live="polite"></p>
-      <p class="wl-fine">One email when it launches. No spam, unsubscribe any time. Sent with MailerLite, see our <a href="privacy/#waitlist">Privacy Policy</a>.</p>
-    </div>
   </div>
 </section>
 

@@ -13,7 +13,7 @@
   "use strict";
 
   var IOS_STORE = "https://apps.apple.com/app/id6809999070";
-  var ANDROID_STORE = ""; // paste the Google Play listing URL here once it is live
+  var ANDROID_STORE = "https://play.google.com/store/apps/details?id=com.chookychasinglife.notanothermonday";
   var ANDROID_PACKAGE = "com.chookychasinglife.notanothermonday";
   var APP_SCHEME = "notanothermonday";
   var SUPABASE_URL = "https://ihksdtvroojveawpqpav.supabase.co";
