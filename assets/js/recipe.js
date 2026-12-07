@@ -22,6 +22,7 @@
   var PHOTO_PATH = /^[0-9a-fA-F-]{36}\/[A-Za-z0-9_-]{1,80}\.jpg$/;
   var MAX_PAYLOAD = 24000;
   var MAX_TITLE = 120;
+  var MAX_DESCRIPTION = 300;
   var MAX_INGREDIENTS = 4000;
   var MAX_METHOD = 8000;
 
@@ -57,6 +58,7 @@
     if (!title) return null;
     return {
       title: title,
+      description: clean(data.d, MAX_DESCRIPTION),
       ingredients: clean(data.i, MAX_INGREDIENTS),
       method: clean(data.m, MAX_METHOD),
       servings: cleanNumber(data.s, 100),
@@ -101,6 +103,12 @@
   function render(recipe) {
     document.getElementById("r-title").textContent = recipe.title;
     document.title = recipe.title + " — Not Another Monday";
+
+    if (recipe.description) {
+      var description = document.getElementById("r-description");
+      description.textContent = recipe.description;
+      description.hidden = false;
+    }
 
     var facts = [];
     if (recipe.servings !== null) facts.push("Serves " + recipe.servings);
